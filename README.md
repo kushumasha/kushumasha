@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hey there, I'm Kushumasha!
 
-<!--
-**kushumasha/kushumasha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧑‍🎓 Student & Unofficial Coder
+I’m a passionate student and self-taught coder, always exploring new technologies and building cool projects. I love learning by doing, experimenting with code, and working on open-source initiatives.
 
-Here are some ideas to get you started:
+## 🚀 Projects I’m Working On
+- [Provider](https://github.com/kushumasha/Provider)
+- [Miss_Provider](https://github.com/kushumasha/Miss_Provider)
+- [Nobita](https://github.com/kushumasha/Nobita)
+- [Jarvis AI Assistant](https://github.com/kushumasha/jarvis-ai-assistant)
+- [Telethon Music](https://github.com/kushumasha/Telethon-Music)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with Me
+- **Telegram:** [@NobitaBhaskar](https://t.me/NobitaBhaskar)
+
+## 💡 Fun Facts
+- I enjoy collaborating on open-source projects and learning from the community.
+- Always eager to try out new frameworks and automation tools.
+- Coding is my creative outlet!
+
+---
+
+Feel free to check out my repos, open issues, or reach out if you’d like to collaborate or just chat about code. Happy coding! 🚀
